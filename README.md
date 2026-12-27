@@ -12,7 +12,7 @@ This repository shares the main plots and final slides from my summer research p
 * 90% CL upper limit (events): $N_{\text{upper}} = 18.45$ events
 * 90% CL branching fraction upper limit:
   $$\mathcal{B}(B^+ \to K^+ \tau^- \mu^+) < 6.78 \times 10^{-5}$$
-  *(using $N_{\text{BB̄}} = 772 × 10⁶, ε_{\text{MC}} = 0.003259, B(τ → πν) = 10.82%)*
+  *(using $N_{\text{BB̄}} = 772 × 10⁶, $ε_{\text{MC}} = 0.003259, B(τ → πν) = 10.82%)*
 ## Figures
 ![ROC comparison](roc_comparison.png)
 ![KDE templates](kde_templates.png)
