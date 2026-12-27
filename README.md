@@ -18,10 +18,17 @@ $$\mathcal{B}(B^+ \to K^+ \tau^- \mu^+) < 6.78 \times 10^{-5}$$
 
 
 ## Figures
-![ROC comparison](roc_comparison.png)
-![KDE templates](kde_templates.png)
-![Toy MC UL90](toy_mc_ul90.png)
-![Linearity test](linearity_test.jpeg)
+<table>
+  <tr>
+    <td><img src="roc_comparison.png" alt="ROC comparison" width="380"></td>
+    <td><img src="kde_templates.png" alt="KDE templates" width="380"></td>
+  </tr>
+  <tr>
+    <td><img src="toy_mc_ul90.png" alt="Toy MC UL90" width="380"></td>
+    <td><img src="linearity_test.jpeg" alt="Linearity test" width="380"></td>
+  </tr>
+</table>
+
 
 ## Slides
 You can find the full presentation from the final symposium on July 31, 2026 (done together with Kamil Medrek) here: [`presentation ifj pan 2026.pdf`](<presentation ifj pan 2026.pdf>).
